@@ -1,0 +1,40 @@
+name: Redraw the archipelago
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # four times a day; GitHub starts it when it has room, often later
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archipelago
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Draw the last year
+        run: node generate.mjs "$GITHUB_REPOSITORY_OWNER"
+
+      # The pictures live alone in the "pictures" branch, always as a single commit, so the repository never grows.
+      # If the drawing fails, this step does not run and the profile keeps the last good pictures.
+      - name: Publish the pictures
+        env:
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          cd out
+          git init --quiet --initial-branch=pictures
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet --message="Redraw the archipelago"
+          git push --quiet --force "$REMOTE" pictures

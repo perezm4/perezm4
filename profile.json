@@ -1,0 +1,55 @@
+{
+  "role": "CTO at Vatnsból · Reykjavík, Iceland",
+  "links": [
+    { "id": "email", "label": "diego@vatnsbol.is", "href": "mailto:diego@vatnsbol.is", "icon": "email", "alt": "Email: diego@vatnsbol.is" },
+    { "id": "vatnsbol", "label": "vatnsbol.is", "href": "https://vatnsbol.is", "icon": "vatnsbol", "alt": "Vatnsból, the company I work for" }
+  ],
+  "title": {
+    "alt": "Diego Pérez, CTO at Vatnsból. Reykjavík, Iceland. A street of Reykjavík in winter where the letters of my name are the houses."
+  },
+  "map": {
+    "alt": "My last year on GitHub as a floating archipelago in isometric pixel art: every active day is land, the busier the higher, and quiet days are open sea. Winter is snow and ice, summer is desert, spring and autumn are green and golden woods.",
+    "note": "My last year on GitHub, redrawn every day. The busier the day, the higher the land."
+  },
+  "pos": {
+    "title": "Point of sale for Icelandic shops",
+    "text": "My main work at Vatnsból. The till keeps selling when the internet goes down, and the shop runs everything else from the web.",
+    "made": ["Rust", "Tauri", "React", "TypeScript", "SQLite", "PostgreSQL"],
+    "scene": "A small shop in Iceland full of wool jumpers and puffins, with a long receipt that runs out of the till, across the floor and over the edge."
+  },
+  "rpg": {
+    "title": "A Cobblemon RPG",
+    "text": "Mods for Minecraft that turn Cobblemon into an RPG: you fight Pokémon face to face, in real time, instead of taking turns.",
+    "made": ["Java", "Fabric"],
+    "scene": "A player with sword and shield stops the fire of a big horned creature in a stone arena made of blocks."
+  },
+  "survival": {
+    "title": "Isometric survival",
+    "text": "My own game for the browser, on a renderer I wrote for it. I come back to it now and then. The map above is drawn with its art.",
+    "made": ["TypeScript", "WebGL2"],
+    "scene": "A camp on a floating island: a cabin, a mine, a garden, a fire, and someone fishing in a pond that falls over the edge."
+  },
+  "bar": {
+    "title": "Behind the bar",
+    "text": "What began as a job is now a hobby: tending bar with friends at Hús máls og menningar, the Bookstore Bar. It was a bookshop, and it kept the books. Live music every night, always full, and a regular on social media.",
+    "scene": "A bar with books up to the ceiling, a band on a red stage, a crowd with their arms up, a bartender shaking a cocktail, and a queue in the snow."
+  },
+  "brand": {
+    "title": "Core Code 101",
+    "text": "The online shop of a clothing brand that friends of mine run here in Reykjavík.",
+    "made": ["React", "Shopify Hydrogen", "TypeScript"],
+    "href": "https://corecode101.com",
+    "scene": "A photo shoot with two models in hoodies, a rail of clothes, boxes ready to ship, and the shop open in a phone as tall as a door."
+  },
+  "degrees": {
+    "title": "Three degrees",
+    "text": "Computer Engineering came first. I am about to finish a double degree in Business Management and Economics.",
+    "scene": "Three towers of books on a giant open book. One already wears its graduation cap, and two more caps are about to land."
+  },
+  "stack": {
+    "title": "What I build with",
+    "text": "Mostly Rust and TypeScript. Java for the mods, SQL for the data, and Python for the odd script.",
+    "scene": "A port in Reykjavík where every shipping container is a language or a tool: Rust, TypeScript, Java, Python, SQL, React, Tauri, PostgreSQL, SQLite, Tailwind, Hydrogen, Fabric, WebGL2 and Docker."
+  },
+  "note": ["The map uses the art of my own game, inspired by ISO-CORE by JohnBrx. The miniatures are modelled in code and rendered with Blender."]
+}

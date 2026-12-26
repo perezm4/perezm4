@@ -1,0 +1,6 @@
+out/
+data/
+renders/
+preview.html
+__pycache__/
+.DS_Store
