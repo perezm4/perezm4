@@ -93,5 +93,5 @@
 </p>
 
 <p align="center">
-  <sub>The map uses the art of my own game, inspired by ISO-CORE by JohnBrx. The miniatures are modelled in code and rendered with Blender.</sub>
+  <sub>The map uses the art of my own game, inspired by ISO-CORE by JohnBrx. The miniatures are modelled and rendered with Blender.</sub>
 </p>
