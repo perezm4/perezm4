@@ -19,6 +19,9 @@
   <a href="https://vatnsbol.is"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/perezm4/perezm4/main/panels/button-vatnsbol-night.svg">
     <img src="https://raw.githubusercontent.com/perezm4/perezm4/main/panels/button-vatnsbol-day.svg" alt="Vatnsból, the company I work for"></picture></a>
+  <a href="https://diegoperezmartinez.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/perezm4/perezm4/main/panels/button-portfolio-night.svg">
+    <img src="https://raw.githubusercontent.com/perezm4/perezm4/main/panels/button-portfolio-day.svg" alt="My portfolio: diegoperezmartinez.com"></picture></a>
 </p>
 
 <p align="center">

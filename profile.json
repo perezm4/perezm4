@@ -2,7 +2,8 @@
   "role": "CTO at Vatnsból · Reykjavík, Iceland",
   "links": [
     { "id": "email", "label": "diego@vatnsbol.is", "href": "mailto:diego@vatnsbol.is", "icon": "email", "alt": "Email: diego@vatnsbol.is" },
-    { "id": "vatnsbol", "label": "vatnsbol.is", "href": "https://vatnsbol.is", "icon": "vatnsbol", "alt": "Vatnsból, the company I work for" }
+    { "id": "vatnsbol", "label": "vatnsbol.is", "href": "https://vatnsbol.is", "icon": "vatnsbol", "alt": "Vatnsból, the company I work for" },
+    { "id": "portfolio", "label": "diegoperezmartinez.com", "href": "https://diegoperezmartinez.com", "icon": "swallow", "alt": "My portfolio: diegoperezmartinez.com" }
   ],
   "title": {
     "alt": "Diego Pérez, CTO at Vatnsból. Reykjavík, Iceland. A street of Reykjavík in winter where the letters of my name are the houses."
@@ -51,5 +52,5 @@
     "text": "Mostly Rust and TypeScript. Java for the mods, SQL for the data, and Python for the odd script.",
     "scene": "A port in Reykjavík where every shipping container is a language or a tool: Rust, TypeScript, Java, Python, SQL, React, Tauri, PostgreSQL, SQLite, Tailwind, Hydrogen, Fabric, WebGL2 and Docker."
   },
-  "note": ["The map uses the art of my own game, inspired by ISO-CORE by JohnBrx. The miniatures are modelled in code and rendered with Blender."]
+  "note": ["The map uses the art of my own game, inspired by ISO-CORE by JohnBrx. The miniatures are modelled and rendered with Blender."]
 }
